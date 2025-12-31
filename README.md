@@ -14,4 +14,4 @@ How to Run
 2. Open `index.html` in a web browser
 
 Live Demo
-https://ananhany238.github.io/cv-html-project/
+https://ananhany238.github.io/cv-html-project
