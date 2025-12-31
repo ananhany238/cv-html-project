@@ -15,3 +15,5 @@ How to Run
 
 Live Demo
 https://ananhany238.github.io/cv-html-project
+Project file URL
+https://roadmap.sh/projects/single-page-cv
